@@ -6,7 +6,8 @@
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
   "routes": [
-    { "pattern": "valuation.mackhaymond.co", "custom_domain": true }
+    { "pattern": "valuation.mackhaymond.co", "custom_domain": true },
+    { "pattern": "valuation.mackhaymond.com", "custom_domain": true }
   ],
   "assets": {
     "directory": "./public",
